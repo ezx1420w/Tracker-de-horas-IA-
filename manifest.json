@@ -1,0 +1,22 @@
+{
+  "name": "Control de Prácticas Profesionalizantes",
+  "short_name": "Prácticas",
+  "description": "Registra y controla tus horas de prácticas profesionalizantes hacia la meta de 200 horas.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#6366f1",
+  "theme_color": "#6366f1",
+  "lang": "es",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
